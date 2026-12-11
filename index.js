@@ -85,7 +85,7 @@ export default {
           },
           body: JSON.stringify({
             contents: [{ role: "user", parts: [{ text: prompt }] }],
-            generationConfig: { maxOutputTokens: 1200 },
+            generationConfig: { maxOutputTokens: 4000 },
           }),
         }
       );
